@@ -1,0 +1,1 @@
+prtótipo de bruteforce com aproximadamente 12 milhões de senhas mais comuns e vazadas
